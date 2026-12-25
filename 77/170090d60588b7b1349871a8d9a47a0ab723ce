@@ -1,0 +1,18 @@
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+lib/data/src/binary/bson.rs
+  h_2a423d2169049d 56-59
+lib/data/src/binary/tests.rs
+  h_2a423d2169049d 424-428
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "77170090d60588b7b1349871a8d9a47a0ab723ce",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
