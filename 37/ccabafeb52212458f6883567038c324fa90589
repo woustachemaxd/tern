@@ -1,0 +1,16 @@
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+lib/notebook/src/html.rs
+  h_2a423d2169049d 72-75,372-375,1177-1179,1264
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "37ccabafeb52212458f6883567038c324fa90589",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
