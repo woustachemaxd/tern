@@ -1,0 +1,17 @@
+lib/editor/src/compare.rs
+  h_2a423d2169049d 92-93,100-116,118,120-127,134-135,486,683-707,722-723,733,779,782-783,816,875-883,885-909,911-913,929-930
+  h_2a423d2169049d 117,119,128-133,884,910,914-928
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "435a806e218fc2dd8d8dbfcc5ecfe909db4ff39a",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
