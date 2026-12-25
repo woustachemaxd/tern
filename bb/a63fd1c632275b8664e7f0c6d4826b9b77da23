@@ -1,0 +1,17 @@
+app/tern/src/view/palette.rs
+  h_2a423d2169049d 109-112,2243-2244,2246-2249,2252-2257,3702-3734
+  h_2a423d2169049d 2245,2250-2251
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bba63fd1c632275b8664e7f0c6d4826b9b77da23",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
