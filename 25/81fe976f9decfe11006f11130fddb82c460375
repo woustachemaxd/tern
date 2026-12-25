@@ -1,0 +1,16 @@
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+lib/db/src/spreadsheet.rs
+  h_2a423d2169049d 868-873,876,2392-2399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "2581fe976f9decfe11006f11130fddb82c460375",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
