@@ -1,0 +1,16 @@
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-19
+lib/editor/src/markup_org_rst.rs
+  h_2a423d2169049d 498,516,3046-3054
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "44a569a4c37d1b57385cc00c49ded0410863ea58",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
