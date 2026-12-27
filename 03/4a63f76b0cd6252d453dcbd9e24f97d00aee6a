@@ -1,0 +1,20 @@
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 38
+app/tern/src/view/git/palette.rs
+  h_2a423d2169049d 35,46,55-57,490-491,500-501,513-514,1220,1222-1223
+app/tern/src/view/palette.rs
+  h_2a423d2169049d 86,109-163,2307-2308,2316-2319,2321-2322,2324,2326-2333,2335,3020-3025,3810-3874,3876,3894-3895
+lib/textbuf/src/fuzzy.rs
+  h_2a423d2169049d 17-54,341-353
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "034a63f76b0cd6252d453dcbd9e24f97d00aee6a",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
