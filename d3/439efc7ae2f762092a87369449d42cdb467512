@@ -1,0 +1,20 @@
+app/tern/src/session/tests.rs
+  h_2a423d2169049d 1288-1322
+app/tern/CHANGELOG.md
+  h_2a423d2169049d 16-17,52-55
+app/tern/src/session/pane.rs
+  h_2a423d2169049d 1331-1337,1554
+app/tern/src/program.rs
+  h_2a423d2169049d 30-31,754-755,757-761
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d3439efc7ae2f762092a87369449d42cdb467512",
+  "prompts": {},
+  "humans": {
+    "h_2a423d2169049d": {
+      "author": "deepanshu sharma <deepanshu1115@gmail.com>"
+    }
+  }
+}
